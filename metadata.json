@@ -1,0 +1,6 @@
+{
+  "name": "Edu Admin",
+  "description": "Sistem Informasi Manajemen Sekolah & Perangkat Ajar Terpadu berbasis Firebase Authentication, Cloud Firestore, dan Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
